@@ -1,16 +1,40 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" alt="sou-gith" width="100%">
+</p>
 
-<!--
-**sou-gith/sou-gith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+hostname SOU-GITH
+!
+interface Formation0/1
+ description TSSR @ BeWeb
+ status up
+!
+interface Stage0/1
+ description recherche de stage 15/02 -> 09/04/2027
+ status listening
+!
+interface Lab0/1
+ description Proxmox, Hyper-V, Debian, Windows Server
+ status up
+!
+interface Veille0/1
+ description réseau, matériel, cybersécurité
+ status up
+!
+end
+```
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://img.shields.io/badge/Debian-4C1D95?style=flat-square&logo=debian&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows_Server-4C1D95?style=flat-square&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/Proxmox-4C1D95?style=flat-square&logo=proxmox&logoColor=white">
+  <img src="https://img.shields.io/badge/Hyper--V-4C1D95?style=flat-square">
+  <img src="https://img.shields.io/badge/Cisco-4C1D95?style=flat-square&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/PowerShell-4C1D95?style=flat-square&logo=powershell&logoColor=white">
+  <img src="https://img.shields.io/badge/Bash-4C1D95?style=flat-square&logo=gnubash&logoColor=white">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="TON_LIEN_LINKEDIN"><img src="https://img.shields.io/badge/linkedin-6D28D9?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:TON_ADRESSE"><img src="https://img.shields.io/badge/mail-6D28D9?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
