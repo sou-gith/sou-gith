@@ -35,6 +35,6 @@ end
 </p>
 
 <p>
-  <a href="TON_LIEN_LINKEDIN"><img src="https://img.shields.io/badge/linkedin-6D28D9?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:TON_ADRESSE"><img src="https://img.shields.io/badge/mail-6D28D9?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://linkedin.com/in/sorya-soriano"><img src="https://img.shields.io/badge/linkedin-6D28D9?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:sorya.soriano@outlook.fr"><img src="https://img.shields.io/badge/mail-6D28D9?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
